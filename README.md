@@ -1,12 +1,16 @@
-## 💫 About Me:
-I'm a passionate developer specializing in both mobile and backend development. With expertise in Flutter & Laravel, I build scalable and high-performance mobile applications that provide seamless user experiences.<br>
+### Full-Stack Software Engineer | Web, Mobile & Backend
 
-## 💬 Ask me about:<br>
-Flutter (State management, DB integration)<br>
-Laravel (Multi-user backend, API structuring)<br>
-React & Next.js (Modern, dynamic web apps)<br>
-Full-Stack Dev (APIs, authentication, scalability)<br>
-Let's build something amazing together! 🔥<br>
+I'm a Full-Stack Software Engineer passionate about designing and building scalable, reliable, and high-performance software solutions. I work across web, mobile, and backend development, turning ideas into practical applications with clean architecture and seamless user experiences.
+
+I enjoy solving complex technical challenges, designing efficient APIs, integrating databases, and working with different technologies to build solutions that make a real impact.
+
+### 💬 What I Work With
+
+- **Mobile Development:** Flutter, Dart, IOS/Android/Desktop Applications
+- **Frontend Development:** React.js, Next.js, Angular, JavaScript, TypeScript
+- **Backend Development:** Laravel, Node.js, Express.js, NestJS, .NET, C#, FastAPI
+- **Database & Storage:** PostgreSQL, MySQL, MongoDB, Firebase, Supabase, Redis
+- **Other Interests:** REST APIs, Software Architecture, System Integration, AI & Machine Learning
 
 
 ## 🌐 Socials:
